@@ -1,0 +1,122 @@
+number,country,iso3,N,I,O
+1,Algeria,DZA,1,1,0
+2,Angola,AGO,1,0,0
+3,Benin,BEN,1,0,0
+4,Botswana,BWA,1,1,0
+5,Burkina Faso,BFA,1,0,0
+6,Burundi,BDI,1,0,0
+7,Cameroon,CMR,1,1,0
+8,Central Afr. Rep.,CAF,1,0,0
+9,Chad,TCD,1,0,0
+10,"Congo, Peop. Rep.",COG,1,0,0
+11,Egypt,EGY,1,0,0
+12,Ethiopia,ETH,1,1,0
+13,Gabon,GAB,0,0,0
+14,"Gambia, The",GMB,0,0,0
+15,Ghana,GHA,1,0,0
+16,Guinea,GIN,0,0,0
+17,Ivory Coast,CIV,1,1,0
+18,Kenya,KEN,1,1,0
+19,Lesotho,LSO,0,0,0
+20,Liberia,LBR,1,0,0
+21,Madagascar,MDG,1,1,0
+22,Malawi,MWI,1,1,0
+23,Mali,MLI,1,1,0
+24,Mauritania,MRT,1,0,0
+25,Mauritius,MUS,1,0,0
+26,Morocco,MAR,1,1,0
+27,Mozambique,MOZ,1,0,0
+28,Niger,NER,1,0,0
+29,Nigeria,NGA,1,1,0
+30,Rwanda,RWA,1,0,0
+31,Senegal,SEN,1,1,0
+32,Sierra Leone,SLE,1,0,0
+33,Somalia,SOM,1,0,0
+34,S. Africa,ZAF,1,1,0
+35,Sudan,SDN,1,0,0
+36,Swaziland,SWZ,0,0,0
+37,Tanzania,TZA,1,1,0
+38,Togo,TGO,1,0,0
+39,Tunisia,TUN,1,1,0
+40,Uganda,UGA,1,0,0
+41,Zaire,COD,1,0,0
+42,Zambia,ZMB,1,1,0
+43,Zimbabwe,ZWE,1,1,0
+44,Afghanistan,AFG,0,0,0
+45,Bahrain,BHR,0,0,0
+46,Bangladesh,BGD,1,1,0
+47,Burma,MMR,1,1,0
+48,Hong Kong,HKG,1,1,0
+49,India,IND,1,1,0
+50,Iran,IRN,0,0,0
+51,Iraq,IRQ,0,0,0
+52,Israel,ISR,1,1,0
+53,Japan,JPN,1,1,1
+54,Jordan,JOR,1,1,0
+55,"Korea, Rep. of",KOR,1,1,0
+56,Kuwait,KWT,0,0,0
+57,Malaysia,MYS,1,1,0
+58,Nepal,NPL,1,0,0
+59,Oman,OMN,0,0,0
+60,Pakistan,PAK,1,1,0
+61,Philippines,PHL,1,1,0
+62,Saudi Arabia,SAU,0,0,0
+63,Singapore,SGP,1,1,0
+64,Sri Lanka,LKA,1,1,0
+65,Syrian Arab Rep.,SYR,1,1,0
+66,Taiwan,TWN,0,0,0
+67,Thailand,THA,1,1,0
+68,U. Arab Emirates,ARE,0,0,0
+69,Yemen,YEM,0,0,0
+70,Austria,AUT,1,1,1
+71,Belgium,BEL,1,1,1
+72,Cyprus,CYP,0,0,0
+73,Denmark,DNK,1,1,1
+74,Finland,FIN,1,1,1
+75,France,FRA,1,1,1
+76,"Germany, Fed. Rep.",DEU,1,1,1
+77,Greece,GRC,1,1,1
+78,Iceland,ISL,0,0,0
+79,Ireland,IRL,1,1,1
+80,Italy,ITA,1,1,1
+81,Luxembourg,LUX,0,0,0
+82,Malta,MLT,0,0,0
+83,Netherlands,NLD,1,1,1
+84,Norway,NOR,1,1,1
+85,Portugal,PRT,1,1,1
+86,Spain,ESP,1,1,1
+87,Sweden,SWE,1,1,1
+88,Switzerland,CHE,1,1,1
+89,Turkey,TUR,1,1,1
+90,United Kingdom,GBR,1,1,1
+91,Barbados,BRB,0,0,0
+92,Canada,CAN,1,1,1
+93,Costa Rica,CRI,1,1,0
+94,Dominican Rep.,DOM,1,1,0
+95,El Salvador,SLV,1,1,0
+96,Guatemala,GTM,1,1,0
+97,Haiti,HTI,1,1,0
+98,Honduras,HND,1,1,0
+99,Jamaica,JAM,1,1,0
+100,Mexico,MEX,1,1,0
+101,Nicaragua,NIC,1,1,0
+102,Panama,PAN,1,1,0
+103,Trinidad & Tobago,TTO,1,1,0
+104,United States,USA,1,1,1
+105,Argentina,ARG,1,1,0
+106,Bolivia,BOL,1,1,0
+107,Brazil,BRA,1,1,0
+108,Chile,CHL,1,1,0
+109,Colombia,COL,1,1,0
+110,Ecuador,ECU,1,1,0
+111,Guyana,GUY,0,0,0
+112,Paraguay,PRY,1,1,0
+113,Peru,PER,1,1,0
+114,Surinam,SUR,0,0,0
+115,Uruguay,URY,1,1,0
+116,Venezuela,VEN,1,1,0
+117,Australia,AUS,1,1,1
+118,Fiji,FJI,0,0,0
+119,Indonesia,IDN,1,1,0
+120,New Zealand,NZL,1,1,1
+121,Papua New Guinea,PNG,1,0,0
